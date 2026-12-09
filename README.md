@@ -1,16 +1,18 @@
 <div align="center">
   <h1>Olá, eu sou o Jhack 👋</h1>
-  <h3>Desenvolvedor com foco em back-end Java/Spring e front-end React/TypeScript</h3>
+  <h3>DevOps / Platform Engineer · Kubernetes · ArgoCD · Helm · CI/CD · DevSecOps</h3>
 </div>
 
 ---
 
 ### 🧭 Sobre mim
 
-- 🔧 Construo APIs REST e microsserviços com **Spring Boot**, com autenticação via JWT e banco de dados relacional.
-- 🖥️ Desenvolvo interfaces com **React**, **TypeScript** e **Angular**.
-- ☁️ Estudo infraestrutura como código com **Docker**, **Kubernetes**, **Terraform** e **Ansible**.
-- 🌱 Em evolução constante: sempre aprendendo novas ferramentas e boas práticas.
+- 🏢 DevOps na **Sankhya Gestão de Negócios**, no time de **Developer Experience (DevEx)**, cuidando de build, teste e deploy da plataforma.
+- 🔄 Pipelines de CI/CD com **GitLab CI**, **GitHub Actions** e **Jenkins**, e deploy em **Kubernetes** com **Helm** e GitOps via **ArgoCD**.
+- 🛡️ DevSecOps: análise estática e de segurança (SAST/SCA) com **SonarQube**, **Semgrep** e **Trivy**, e correção de vulnerabilidades em Java.
+- 📈 Observabilidade com **Elastic APM** e **Kibana**, e portal do desenvolvedor com **Backstage**.
+- ☕ Base sólida em back-end com **Java**, **Spring Boot** e APIs REST.
+- 🎓 Em preparação para a certificação **Google Cloud Associate Cloud Engineer**.
 
 ---
 
@@ -22,31 +24,36 @@
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" width="52" alt="java logo"  />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="40" width="52" alt="spring logo"  />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" width="52" alt="python logo"  />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" width="52" alt="nodejs logo"  />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" width="52" alt="mysql logo"  />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" width="52" alt="mongodb logo"  />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" height="40" width="52" alt="oracle logo"  />
 
 **Front-end**
 
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" width="52" alt="java logo"  />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" width="52" alt="javascript logo"  />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" width="52" alt="typescript logo"  />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" width="52" alt="react logo"  />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" height="40" width="52" alt="angular logo"  />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" width="52" alt="html5 logo"  />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" width="52" alt="css3 logo"  />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="40" width="52" alt="bash logo"  />
 
-**Infra e ferramentas**
+**Infra, CI/CD e observabilidade**
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" width="52" alt="docker logo"  />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" height="40" width="52" alt="kubernetes logo"  />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/helm/helm-original.svg" height="40" width="52" alt="helm logo"  />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" width="52" alt="docker logo"  />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" width="52" alt="linux logo"  />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gitlab/gitlab-original.svg" height="40" width="52" alt="gitlab logo"  />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" width="52" alt="github logo"  />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jenkins/jenkins-original.svg" height="40" width="52" alt="jenkins logo"  />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/elasticsearch/elasticsearch-original.svg" height="40" width="52" alt="elastic logo"  />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" height="40" width="52" alt="terraform logo"  />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ansible/ansible-original.svg" height="40" width="52" alt="ansible logo"  />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" width="52" alt="git logo"  />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" width="52" alt="github logo"  />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gitlab/gitlab-original.svg" height="40" width="52" alt="gitlab logo"  />
 
 </div>
+
+---
+
+### 🎓 Formação
+
+- **Estácio**: Análise e Desenvolvimento de Sistemas (2023 – 2025)
 
 ---
 
