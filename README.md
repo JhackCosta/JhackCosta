@@ -24,7 +24,28 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" width="52" alt="nodejs logo"  />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" height="40" width="52" alt="npm logo"  />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" height="40" width="52" alt="oracle logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" width="52" alt="python logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" width="52" alt="typescript logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="40" width="52" alt="spring logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" height="40" width="52" alt="angular logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" height="40" width="52" alt="kubernetes logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" height="40" width="52" alt="terraform logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ansible/ansible-original.svg" height="40" width="52" alt="ansible logo"  />
 </div>
+
+###
+<div align="center">
+  <h3>Projetos em destaque</h3>
+</div>
+
+- **[alura-food](https://github.com/JhackCosta/alura-food)**: microsserviços de pagamentos e pedidos com Spring Boot, RabbitMQ, MySQL e Docker.
+- **[Gestao-Frete](https://github.com/JhackCosta/Gestao-Frete)**: API de gestão de fretes em Spring Boot com autenticação via JWT.
+- **[Logistica-Maxima](https://github.com/JhackCosta/Logistica-Maxima)**: cadastro de clientes em Angular.
+- **[Adotepet-api](https://github.com/JhackCosta/Adotepet-api)**: API de adoção de pets em Spring Boot.
+- **[Kubernetes-Helm](https://github.com/JhackCosta/Kubernetes-Helm)**, **[Terraform-aic](https://github.com/JhackCosta/Terraform-aic)** e **[ansible](https://github.com/JhackCosta/ansible)**: infraestrutura como código.
+
+###
+
 
 ###
 <div align="center">
